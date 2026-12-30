@@ -1,0 +1,1 @@
+import{t}from"./preload-helper.DfFsAu5Z.js";var e=()=>t(()=>import(`./glas.DUVpyeQK.js`),[]);document.readyState===`complete`?e():addEventListener(`load`,e,{once:!0});

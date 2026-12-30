@@ -1,0 +1,1 @@
+document.querySelector(`[data-choose]`)?.addEventListener(`change`,e=>{let t=e.target,n=document.querySelector(`[data-example-button]`);n&&(n.textContent=`See the ${t.dataset.name.toLowerCase()} example`,n.href=`#`+t.value),document.dispatchEvent(new CustomEvent(`mone:form`,{detail:t.closest(`[data-form]`).dataset.form}))});

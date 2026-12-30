@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/scroll.BTWGO91f.js","_astro/ScrollTrigger.CEEG_VF8.js","_astro/preload-helper.DfFsAu5Z.js"])))=>i.map(i=>d[i]);
+import{t}from"./preload-helper.DfFsAu5Z.js";var e=()=>t(()=>import(`./scroll.BTWGO91f.js`),__vite__mapDeps([0,1,2]));document.readyState===`complete`?e():addEventListener(`load`,e,{once:!0});
